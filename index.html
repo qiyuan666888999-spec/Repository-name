@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <title>幸运礼品抽奖</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+  <div class="bg-stars"></div>
+  <div class="page">
+    <header class="header">
+      <div class="brand">🏆 NEDERLANDSE & EUROPESE PREMIUM MERKEN</div>
+      <h1>幸运大抽奖</h1>
+      <p>奖品仅为：风扇 70% · 冷风机 20% · 空调 10%</p>
+    </header>
+
+    <main class="panel">
+      <div class="wheel-area">
+        <div class="pointer"></div>
+        <canvas id="wheel" width="720" height="720"></canvas>
+        <button id="spinBtn" class="center-btn">
+          <span>🎁</span>
+          点击抽奖
+        </button>
+      </div>
+
+      <div class="notice-bar" id="noticeBar">
+        🎉 恭喜 156****789 抽中 风扇
+      </div>
+
+      <section class="result" id="resultBox">
+        <div class="result-icon">🎁</div>
+        <div class="result-title">您的奖品已保留</div>
+        <div class="result-text">点击转盘开始抽取礼品</div>
+      </section>
+
+      <section class="gifts">
+        <div class="gift-card"><span>🌀</span><b>风扇</b><em>中奖概率 70%</em></div>
+        <div class="gift-card"><span>💨</span><b>冷风机</b><em>中奖概率 20%</em></div>
+        <div class="gift-card"><span>❄️</span><b>空调</b><em>中奖概率 10%</em></div>
+      </section>
+
+      <section class="rules">
+        <h2>活动说明</h2>
+        <p>奖品仅限风扇、冷风机、空调，没有其它选项。中奖结果即时显示，奖品将尽快为您安排发放。</p>
+      </section>
+    </main>
+
+    <footer>公平公正 · 真实有效 · 免费配送 · 数量有限</footer>
+  </div>
+
+  <div class="popup" id="popup">
+    <div class="popup-card">
+      <div class="popup-icon" id="popupIcon">🎉</div>
+      <h3>恭喜中奖</h3>
+      <p id="popupText">您抽中了风扇</p>
+      <button id="confirmBtn">确认领取</button>
+    </div>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
